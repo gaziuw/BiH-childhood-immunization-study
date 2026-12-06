@@ -23,9 +23,9 @@ This repository archives the full Large Language Model (LLM) system prompts, Kob
 
 ---
 
-## Phase 1 Surveillance Tables & Supplementary Provenance (`data/`)
+## Phase 1 Surveillance Tables & Supplementary Provenance
 
-Both the original multi-sheet Excel workbook (`data/Phase1_All_Tables_and_S1_Provenance.xlsx`) and individual UTF-8 CSV exports (`data/csv/`) are provided for direct browser inspection and reproducible analysis in R or Python:
+Both the original multi-sheet Excel workbook (Phase1_All_Tables_and_S1_Provenance.xlsx) and individual UTF-8 CSV exports (Table1_Clean.csv through S1E_Outbreak_LineList.csv) are provided for direct browser inspection and reproducible analysis in R or Python:
 
 | Sheet / CSV File | Rows × Cols | Contents |
 | :--- | :---: | :--- |
@@ -61,8 +61,8 @@ All LLM-assisted extraction and quality appraisal runs were executed in Google A
 
 ## Prompt Provenance & Execution Notes
 
-1. **Google AI Studio System Instructions Setup:** Both `prompts/01_data_extraction_prompt.md` and `prompts/02_quality_assessment_prompt.md` were deployed directly inside the **System Instructions** pane of Google AI Studio (`gemini-pro-latest`) with source full-text PDFs or titles/abstracts supplied in the user turn. Prior to full-corpus processing, the quality appraisal prompt was piloted on both empirical studies and non-empirical government immunization reports to confirm accurate instrument routing (e.g., routing government reports to Pathway C Adapted AACODS while outputting `888 - Not Applicable` for MMAT and CASP).
-2. **KoboToolbox `id_string` vs. Form Title:** In `prompts/01_data_extraction_prompt.md`, `enter_covidence_id` is the literal KoboToolbox XLSForm `settings` tab identifier (`id_string`), while `bih_besd_scoping_v1` (version `2026101402`) is the descriptive form title. Choice-list references (`geo_scope`, `setting_ur`, and `antigen_list`) correspond to the categorical option sets defined in items `1.10`, `1.12`, and `2.2.2`, respectively. Minor original prompt wording (e.g., `Specific Vaccien(s)` in item `4.2.8`) is retained verbatim for strict methodological provenance.
+1. **Google AI Studio System Instructions Setup:** Both `01_data_extraction_prompt.md` and `02_quality_assessment_prompt.md` were deployed directly inside the **System Instructions** pane of Google AI Studio (`gemini-pro-latest`) with source full-text PDFs or titles/abstracts supplied in the user turn. Prior to full-corpus processing, the quality appraisal prompt was piloted on both empirical studies and non-empirical government immunization reports to confirm accurate instrument routing (e.g., routing government reports to Pathway C Adapted AACODS while outputting `888 - Not Applicable` for MMAT and CASP).
+2. **KoboToolbox `id_string` vs. Form Title:** In `01_data_extraction_prompt.md`, `enter_covidence_id` is the literal KoboToolbox XLSForm `settings` tab identifier (`id_string`), while `bih_besd_scoping_v1` (version `2026101402`) is the descriptive form title. Choice-list references (`geo_scope`, `setting_ur`, and `antigen_list`) correspond to the categorical option sets defined in items `1.10`, `1.12`, and `2.2.2`, respectively. Minor original prompt wording (e.g., `Specific Vaccien(s)` in item `4.2.8`) is retained verbatim for strict methodological provenance.
 
 ---
 
