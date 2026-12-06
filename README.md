@@ -1,9 +1,9 @@
 # LLM-Assisted Data Extraction, Quality Assessment & Phase 1 Surveillance Data: Childhood Immunization in Bosnia and Herzegovina (2005–2025)
 
-This repository archives the full Large Language Model (LLM) system prompts, KoboToolbox variable mappings, quality appraisal routing protocols, model provenance hyperparameters, and Phase 1 epidemiological tables and provenance datasets supporting the manuscript **"A mixed-methods study of childhood immunization coverage, outbreaks, and reported barriers in Bosnia and Herzegovina."** The study pairs 2005–2025 administrative immunization and disease surveillance data from the Federation of Bosnia and Herzegovina (FBiH) and Republika Srpska (RS) (excluding Brčko District) with an AI-assisted rapid systematic review of 91 publications and reports mapped to the World Health Organization's Behavioural and Social Drivers (BeSD) framework.
+This repository archives the full Large Language Model (LLM) system prompts, KoboToolbox variable mappings, quality appraisal protocols, large language model provenance hyperparameters, and vaccine coverage related epidemiological tables and datasets supporting the manuscript **"A mixed-methods study of childhood immunization coverage, outbreaks, and reported barriers in Bosnia and Herzegovina."** The study triangulated 2005–2025 administrative immunization and disease surveillance data from the Federation of Bosnia and Herzegovina (FBiH) and Republika Srpska (RS) with an AI-assisted rapid systematic review of 91 publications and reports mapped to the World Health Organization's Behavioural and Social Drivers (BeSD) framework for thematic synthesis of secondary construct.
 
 * **Protocol Registration (OSF):** https://osf.io/325ny
-* **Lead Investigator:** Mohammad Gazi, DrGH, MSc, DVM — Research Scientist, University of Washington School of Pharmacy
+* **Corresponding Author:** Mohammad Gazi Shah Alam, DrGH, MSc, DVM — Research Scientist, University of Washington School of Pharmacy
 * **KoboToolbox Form Version:** `bih_besd_scoping_v1` (Form ID / `id_string`: `enter_covidence_id`, Version: `2026101402`, Style: `theme-grid`, Language: English `en`)
 
 ---
@@ -62,7 +62,7 @@ All LLM-assisted extraction and quality appraisal runs were executed in Google A
 ## Prompt Provenance & Execution Notes
 
 1. **Google AI Studio System Instructions Setup:** Both `01_data_extraction_prompt.md` and `02_quality_assessment_prompt.md` were deployed directly inside the **System Instructions** pane of Google AI Studio (`gemini-pro-latest`) with source full-text PDFs or titles/abstracts supplied in the user turn. Prior to full-corpus processing, the quality appraisal prompt was piloted on both empirical studies and non-empirical government immunization reports to confirm accurate instrument routing (e.g., routing government reports to Pathway C Adapted AACODS while outputting `888 - Not Applicable` for MMAT and CASP).
-2. **KoboToolbox `id_string` vs. Form Title:** In `01_data_extraction_prompt.md`, `enter_covidence_id` is the literal KoboToolbox XLSForm `settings` tab identifier (`id_string`), while `bih_besd_scoping_v1` (version `2026101402`) is the descriptive form title. Choice-list references (`geo_scope`, `setting_ur`, and `antigen_list`) correspond to the categorical option sets defined in items `1.10`, `1.12`, and `2.2.2`, respectively. Minor original prompt wording (e.g., `Specific Vaccien(s)` in item `4.2.8`) is retained verbatim for strict methodological provenance.
+2. **KoboToolbox `id_string` vs. Form Title:** In `01_data_extraction_prompt.md`, `enter_covidence_id` is the literal KoboToolbox XLSForm `settings` tab identifier (`id_string`), while `bih_besd_scoping_v1` (version `2026101402`) is the descriptive form title. Choice-list references (`geo_scope`, `setting_ur`, and `vaccine_list`) correspond to the categorical option sets defined in items `1.10`, `1.12`, and `2.2.2`, respectively. Minor original prompt wording (e.g., `Specific Vaccien(s)` in item `4.2.8`) is retained verbatim for strict methodological provenance.
 
 ---
 
