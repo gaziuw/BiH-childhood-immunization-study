@@ -10,15 +10,15 @@ This repository archives the full Large Language Model (LLM) system prompts, Kob
 
 ## Repository Structure
 
-| Path | Description |
+| File | Description |
 | :--- | :--- |
 | `README.md` | Study overview, LLM provenance hyperparameters, prompt execution notes, dataset guide, and license. |
-| `prompts/01_data_extraction_prompt.md` | Structured 6-module data extraction prompt mapped directly to KoboToolbox (`bih_besd_scoping_v1`, v`2026101402`) covering bibliometrics, quantitative vaccine coverage/dropout and VPD outbreaks, health system transitions, WHO BeSD barriers/drivers, interventions, and HITL verification. |
-| `prompts/02_quality_assessment_prompt.md` | Three-instrument methodological quality appraisal system prompt routing primary empirical studies to **MMAT**, evidence syntheses to **CASP**, and non-empirical grey literature/government reports to **Adapted AACODS**, with mandatory verbatim source anchoring. |
-| `config/llm_provenance_hyperparameters.md` | Human-readable provenance table documenting exact LLM model endpoint, release date, decoding hyperparameters, input modalities, and oversight protocol. |
-| `config/llm_provenance_hyperparameters.json` | Machine-readable JSON version of the LLM system provenance and hyperparameter specifications. |
-| `data/Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 provenance datasets (`S1A`–`S1E`). |
-| `data/csv/` | Browser-viewable UTF-8 CSV exports of all 7 worksheets from `Phase1_All_Tables_and_S1_Provenance.xlsx`. |
+| `01_data_extraction_prompt.md` | Structured 6-module data extraction prompt mapped directly to KoboToolbox (`bih_besd_scoping_v1`, v`2026101402`). |
+| `02_quality_assessment_prompt.md` | Three-instrument methodological quality appraisal system prompt routing records to **MMAT**, **CASP**, or **Adapted AACODS**. |
+| `llm_provenance_hyperparameters.md` | Human-readable provenance table documenting LLM endpoint, release date, decoding hyperparameters, and oversight protocol. |
+| `llm_provenance_hyperparameters.json` | Machine-readable JSON version of the LLM system provenance and hyperparameter specifications. |
+| `Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 datasets (`S1A`–`S1E`). |
+| `Table1_Clean.csv` – `S1E_Outbreak_LineList.csv` | Browser-viewable UTF-8 CSV exports of all 7 worksheets from `Phase1_All_Tables_and_S1_Provenance.xlsx`. |
 | `LICENSE` | Creative Commons Attribution 4.0 International (CC BY 4.0) reuse terms. |
 
 ---
