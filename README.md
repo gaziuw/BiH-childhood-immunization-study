@@ -1,6 +1,6 @@
-# LLM-Assisted Data Extraction, Quality Assessment & Phase 1 Surveillance Data: Childhood Vaccination Decline in Bosnia and Herzegovina (2005–2025)
+# LLM-Assisted Data Extraction, Quality Assessment & Phase 1 Surveillance Data: Childhood Immunization in Bosnia and Herzegovina (2005–2025)
 
-This repository archives the full Large Language Model (LLM) system prompts, KoboToolbox variable mappings, quality appraisal routing protocols, model provenance hyperparameters, and Phase 1 epidemiological tables and provenance datasets supporting the mixed-methods scoping review on routine childhood immunization coverage trends (2005–2025) and WHO Behavioral and Social Drivers of Vaccination (BeSD) in Bosnia and Herzegovina (91 included records).
+This repository archives the full Large Language Model (LLM) system prompts, KoboToolbox variable mappings, quality appraisal routing protocols, model provenance hyperparameters, and Phase 1 epidemiological tables and provenance datasets supporting the manuscript **"A mixed-methods study of childhood immunization coverage, outbreaks, and reported barriers in Bosnia and Herzegovina."** The study pairs 2005–2025 administrative immunization and disease surveillance data from the Federation of Bosnia and Herzegovina (FBiH) and Republika Srpska (RS) (excluding Brčko District) with an AI-assisted rapid systematic review of 91 publications and reports mapped to the World Health Organization's Behavioural and Social Drivers (BeSD) framework.
 
 * **Protocol Registration (OSF):** https://osf.io/325ny
 * **Lead Investigator:** Mohammad Gazi, DrGH, MSc, DVM — Research Scientist, University of Washington School of Pharmacy
@@ -13,11 +13,11 @@ This repository archives the full Large Language Model (LLM) system prompts, Kob
 | File | Description |
 | :--- | :--- |
 | `README.md` | Study overview, LLM provenance hyperparameters, prompt execution notes, dataset guide, and license. |
-| `01_data_extraction_prompt.md` | Structured 6-module data extraction prompt mapped directly to KoboToolbox (`bih_besd_scoping_v1`, v`2026101402`). |
-| `02_quality_assessment_prompt.md` | Three-instrument methodological quality appraisal system prompt routing records to **MMAT**, **CASP**, or **Adapted AACODS**. |
-| `llm_provenance_hyperparameters.md` | Human-readable provenance table documenting LLM endpoint, release date, decoding hyperparameters, and oversight protocol. |
+| `01_data_extraction_prompt.md` | Structured 6-module data extraction prompt mapped directly to KoboToolbox (`bih_besd_scoping_v1`, v`2026101402`) covering bibliometrics, quantitative vaccine coverage/dropout and VPD outbreaks, health system transitions, WHO BeSD barriers/drivers, interventions, and HITL verification. |
+| `02_quality_assessment_prompt.md` | Three-instrument methodological quality appraisal system prompt routing primary empirical studies to **MMAT**, evidence syntheses to **CASP**, and non-empirical grey literature/government reports to **Adapted AACODS**, with mandatory verbatim source anchoring. |
+| `llm_provenance_hyperparameters.md` | Human-readable provenance table documenting LLM endpoint, release date, decoding hyperparameters, input modalities, and oversight protocol. |
 | `llm_provenance_hyperparameters.json` | Machine-readable JSON version of the LLM system provenance and hyperparameter specifications. |
-| `Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 datasets (`S1A`–`S1E`). |
+| `Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 provenance datasets (`S1A`–`S1E`). |
 | `Table1_Clean.csv` – `S1E_Outbreak_LineList.csv` | Browser-viewable UTF-8 CSV exports of all 7 worksheets from `Phase1_All_Tables_and_S1_Provenance.xlsx`. |
 | `LICENSE` | Creative Commons Attribution 4.0 International (CC BY 4.0) reuse terms. |
 
@@ -25,17 +25,17 @@ This repository archives the full Large Language Model (LLM) system prompts, Kob
 
 ## Phase 1 Surveillance Tables & Supplementary Provenance
 
-Both the original multi-sheet Excel workbook (Phase1_All_Tables_and_S1_Provenance.xlsx) and individual UTF-8 CSV exports (Table1_Clean.csv through S1E_Outbreak_LineList.csv) are provided for direct browser inspection and reproducible analysis in R or Python:
+Both the original multi-sheet Excel workbook (`Phase1_All_Tables_and_S1_Provenance.xlsx`) and individual UTF-8 CSV exports (`Table1_Clean.csv` through `S1E_Outbreak_LineList.csv`) are provided in the repository root for direct browser inspection and reproducible analysis in R or Python:
 
 | Sheet / CSV File | Rows × Cols | Contents |
 | :--- | :---: | :--- |
-| `Table1_Clean` | 20 × 12 | 21-year (2005–2025) routine childhood vaccination coverage and DPT1–DPT3 relative dropout trajectories across FBiH and RS, including period means, years failing target, Annual Percent Change (APC, 95% CI), and p-values. |
-| `Table2_Clean` | 15 × 11 | Summary of major vaccine-preventable disease (VPD) outbreaks across FBiH and RS (total and de-duplicated outbreak cases, deaths, age <10 years %, and vaccination status distribution). |
-| `S1A_Entity_Provenance` | 378 × 11 | Annual entity-level coverage provenance (2005–2025) with observed/capped coverage, numerator (`vaccinated_count`), denominator (`planned_count`), source anchors, and provenance flags. |
-| `S1B_Dropout_Sensitivity` | 42 × 18 | Entity-year dropout sensitivity dataset comparing DPT1–DPT3, HepB1–HepB3, and MMR1–MMR2 absolute percentage-point gaps, relative dropout, negative-dropout flags, and denominator differences. |
-| `S1C_National_BiH_Summary` | 189 × 7 | National Bosnia and Herzegovina annual summaries by antigen (entity counts, unweighted entity mean, pooled vaccinated/planned counts, and cohort-weighted coverage %). |
-| `S1D_Subnational_Provenance` | 2,324 × 9 | Subnational (FBiH cantons and RS regional centers) annual coverage provenance records with source anchors and verification flags. |
-| `S1E_Outbreak_LineList` | 100 × 15 | Granular outbreak line-list detailing jurisdiction, disease, period, subdivision, municipality/locality, setting, raw start/end dates, published cases, hospitalizations, deaths, primary bulletin references, and audit notes. |
+| `Table1_Clean.csv` | 20 × 12 | 21-year (2005–2025) routine childhood vaccination coverage and DPT1–DPT3 relative dropout trajectories across FBiH and RS, including period means, years failing target, Annual Percent Change (APC, 95% CI), and p-values. |
+| `Table2_Clean.csv` | 15 × 11 | Summary of major vaccine-preventable disease (VPD) outbreaks across FBiH and RS (total and de-duplicated outbreak cases, deaths, age <10 years %, and vaccination status distribution). |
+| `S1A_Entity_Provenance.csv` | 378 × 11 | Annual entity-level coverage provenance (2005–2025) with observed/capped coverage, numerator (`vaccinated_count`), denominator (`planned_count`), source anchors, and provenance flags. |
+| `S1B_Dropout_Sensitivity.csv` | 42 × 18 | Entity-year dropout sensitivity dataset comparing DPT1–DPT3, HepB1–HepB3, and MMR1–MMR2 absolute percentage-point gaps, relative dropout, negative-dropout flags, and denominator differences. |
+| `S1C_National_BiH_Summary.csv` | 189 × 7 | National Bosnia and Herzegovina annual summaries by antigen (entity counts, unweighted entity mean, pooled vaccinated/planned counts, and cohort-weighted coverage %). |
+| `S1D_Subnational_Provenance.csv` | 2,324 × 9 | Subnational (FBiH cantons and RS regional centers) annual coverage provenance records with source anchors and verification flags. |
+| `S1E_Outbreak_LineList.csv` | 100 × 15 | Granular outbreak line-list detailing jurisdiction, disease, period, subdivision, municipality/locality, setting, raw start/end dates, published cases, hospitalizations, deaths, primary bulletin references, and audit notes. |
 
 ---
 
