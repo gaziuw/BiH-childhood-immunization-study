@@ -17,8 +17,9 @@ This repository archives the full Large Language Model (LLM) system prompts, Kob
 | `02_quality_assessment_prompt.md` | Three-instrument methodological quality appraisal system prompt routing primary empirical studies to **MMAT**, evidence syntheses to **CASP**, and non-empirical grey literature/government reports to **Adapted AACODS**, with mandatory verbatim source anchoring. |
 | `llm_provenance_hyperparameters.md` | Human-readable provenance table documenting LLM endpoint, release date, decoding hyperparameters, input modalities, and oversight protocol. |
 | `llm_provenance_hyperparameters.json` | Machine-readable JSON version of the LLM system provenance and hyperparameter specifications. |
-| `Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 provenance datasets (`S1A`–`S1E`). |
-| `Table1_Clean.csv` – `S1E_Outbreak_LineList.csv` | Browser-viewable UTF-8 CSV exports of all 7 worksheets from `Phase1_All_Tables_and_S1_Provenance.xlsx`. |
+| `Phase1_All_Tables_and_S1_Provenance.xlsx` | Master 7-sheet Excel workbook containing cleaned Phase 1 manuscript tables (`Table1_Clean`, `Table2_Clean`) and Supplementary File S1 provenance datasets (`S1`). |
+|  S2_Table_Data_Dictionary | Detailing variable name, data type, units/coding, operational definition and harmonisation rules |
+| `Table1_Clean.csv` – `S1_Outbreak_LineList.csv` | Browser-viewable UTF-8 CSV exports of all 7 worksheets from `Phase1_All_Tables_and_S1_Provenance.xlsx`. |
 | `LICENSE` | Creative Commons Attribution 4.0 International (CC BY 4.0) reuse terms. |
 
 ---
@@ -61,7 +62,7 @@ LLM-assisted extraction and quality appraisal runs were executed in Google AI St
 ---
 ## LLM System Provenance & Hyperparameters 2
 
-Cyrillic script bulletins published by Public Health Institute of RS; so, we used Cloude AI (Opus 5.5) chat interface. We kept the system provenance and hyperparameter as it is.
+We used Cloude AI (Opus 5.5) chat interface for Cyrillic script bulletins that are published by Public Health Institute of RS. We kept the system provenance and hyperparameter as it is.
 
 
 ## Prompt Provenance & Execution Notes
