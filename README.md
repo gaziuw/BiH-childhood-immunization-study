@@ -31,17 +31,18 @@ Both the original multi-sheet Excel workbook (`Phase1_All_Tables_and_S1_Provenan
 | :--- | :---: | :--- |
 | `Table1_Clean.csv` | 20 × 12 | 21-year (2005–2025) routine childhood vaccination coverage and DPT1–DPT3 relative dropout trajectories across FBiH and RS, including period means, years failing target, Annual Percent Change (APC, 95% CI), and p-values. |
 | `Table2_Clean.csv` | 15 × 11 | Summary of major vaccine-preventable disease (VPD) outbreaks across FBiH and RS (total and de-duplicated outbreak cases, deaths, age <10 years %, and vaccination status distribution). |
-| `S1A_Entity_Provenance.csv` | 378 × 11 | Annual entity-level coverage provenance (2005–2025) with observed/capped coverage, numerator (`vaccinated_count`), denominator (`planned_count`), source anchors, and provenance flags. |
-| `S1B_Dropout_Sensitivity.csv` | 42 × 18 | Entity-year dropout sensitivity dataset comparing DPT1–DPT3, HepB1–HepB3, and MMR1–MMR2 absolute percentage-point gaps, relative dropout, negative-dropout flags, and denominator differences. |
-| `S1C_National_BiH_Summary.csv` | 189 × 7 | National Bosnia and Herzegovina annual summaries by antigen (entity counts, unweighted entity mean, pooled vaccinated/planned counts, and cohort-weighted coverage %). |
-| `S1D_Subnational_Provenance.csv` | 2,324 × 9 | Subnational (FBiH cantons and RS regional centers) annual coverage provenance records with source anchors and verification flags. |
-| `S1E_Outbreak_LineList.csv` | 100 × 15 | Granular outbreak line-list detailing jurisdiction, disease, period, subdivision, municipality/locality, setting, raw start/end dates, published cases, hospitalizations, deaths, primary bulletin references, and audit notes. |
+| `S1_Data_Ledger_Entity_Provenance.csv` | 378 × 11 | Annual entity-level coverage provenance (2005–2025) with observed/capped coverage, numerator (`vaccinated_count`), denominator (`planned_count`), source anchors, and provenance flags. |
+| `S1_Data_Ledger_Dropout_Sensitivity.csv` | 42 × 18 | Entity-year dropout sensitivity dataset comparing DPT1–DPT3, HepB1–HepB3, and MMR1–MMR2 absolute percentage-point gaps, relative dropout, negative-dropout flags, and denominator differences. |
+| `S1_Data_Ledger_National_BiH_Summary.csv` | 189 × 7 | National Bosnia and Herzegovina annual summaries by antigen (entity counts, unweighted entity mean, pooled vaccinated/planned counts, and cohort-weighted coverage %). |
+| `S1_Data_Ledger_Subnational_Provenance.csv` | 2,324 × 9 | Subnational (FBiH cantons and RS regional centers) annual coverage provenance records with source anchors and verification flags. |
+| `S1_Outbreak_LineList.csv` | 100 × 15 | Granular outbreak line-list detailing jurisdiction, disease, period, subdivision, municipality/locality, setting, raw start/end dates, published cases, hospitalizations, deaths, primary bulletin references, and audit notes. |
+|  S2_Table_Data_Dictionary | 9 × 5 | Detailing variable name, data type, units/coding, operational definition and harmonisation rules  |
 
 ---
 
-## LLM System Provenance & Hyperparameters
+## LLM System Provenance & Hyperparameters 1
 
-All LLM-assisted extraction and quality appraisal runs were executed in Google AI Studio under fixed, low-temperature decoding parameters with 100% Human-in-the-Loop (HITL) verification against primary source texts.
+LLM-assisted extraction and quality appraisal runs were executed in Google AI Studio under fixed, low-temperature decoding parameters with 100% Human-in-the-Loop (HITL) verification against primary source texts.
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -58,6 +59,10 @@ All LLM-assisted extraction and quality appraisal runs were executed in Google A
 | **Human Oversight** | 100% Human Verification |
 
 ---
+## LLM System Provenance & Hyperparameters 2
+
+Cyrillic script bulletins published by Public Health Institute of RS; so, we used Cloude AI (Opus 5.5) chat interface. We kept the system provenance and hyperparameter as it is.
+
 
 ## Prompt Provenance & Execution Notes
 
