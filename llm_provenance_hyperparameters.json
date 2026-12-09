@@ -1,0 +1,38 @@
+{
+  "study_protocol_osf": "https://osf.io/325ny",
+  "kobotoolbox_form": {
+    "form_name": "bih_besd_scoping_v1",
+    "id_string": "enter_covidence_id",
+    "style": "theme-grid",
+    "version": "2026101402",
+    "default_language": "en"
+  },
+  "llm_systems": [
+    {
+      "role": "Primary LLM-assisted data extraction and methodological quality assessment",
+      "model_name": "Gemini Pro Latest",
+      "model_endpoint_alias": "gemini-pro-latest",
+      "developer": "Google",
+      "interface_platform": "Google AI Studio (web-based developer platform and prototyping interface)",
+      "model_engine_release_date": "2026-02-12",
+      "knowledge_cutoff": "2025-01",
+      "temperature": 0.1,
+      "top_p": 0.95,
+      "top_k": 40,
+      "max_output_tokens": 65536,
+      "input_modalities": [
+        "Text (Titles/Abstracts)",
+        "PDF (Full Texts)"
+      ],
+      "human_oversight": "100% Human Verification"
+    },
+    {
+      "role": "Cyrillic-script surveillance bulletins published by the Public Health Institute of Republika Srpska (IZJZ RS)",
+      "model_name": "Claude Opus 5.5",
+      "developer": "Anthropic",
+      "interface_platform": "Claude AI web chat interface",
+      "hyperparameters": "Platform defaults (unmodified)",
+      "human_oversight": "100% Human Verification"
+    }
+  ]
+}
